@@ -1,0 +1,9 @@
+PySide6
+PySide6-WebEngine
+youtube-transcript-api
+ollama
+openai
+markdown
+beautifulsoup4
+playwright
+requests
